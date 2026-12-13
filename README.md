@@ -13,7 +13,8 @@
 [Load Testing](https://github.com/ChaminduAttanayaka/jmeter-aws-load-testing-platform) ·
 [EKS Observability](https://github.com/ChaminduAttanayaka/observability-eks-fargate) ·
 [EKS Terraform Module](https://github.com/ChaminduAttanayaka/terraform-aws-eks-baseline) ·
-[EKS Ops Toolkit](https://github.com/ChaminduAttanayaka/jenkins-eks-ops-toolkit)
+[EKS Ops Toolkit](https://github.com/ChaminduAttanayaka/jenkins-eks-ops-toolkit) ·
+[Jaeger Tracing](https://github.com/ChaminduAttanayaka/jaeger-ecs-fargate-otel)
 
 </div>
 
@@ -42,6 +43,7 @@ All verifiable on [Credly](https://www.credly.com/users/chamindu-attanayaka).
 | [grafana-backup-restore-toolkit](https://github.com/ChaminduAttanayaka/grafana-backup-restore-toolkit) | Backup and restore of Grafana dashboards, folders, datasources and alerting via the HTTP API |
 | [terraform-aws-eks-baseline](https://github.com/ChaminduAttanayaka/terraform-aws-eks-baseline) | Secure-by-default Terraform module for EKS: VPC, KMS encryption, private endpoint, IRSA, add-ons, tested with `terraform test` |
 | [jenkins-eks-ops-toolkit](https://github.com/ChaminduAttanayaka/jenkins-eks-ops-toolkit) | Jenkins pipelines for EKS day-2 operations: HPA, PDB, safe rollout restarts and ECR image builds |
+| [jaeger-ecs-fargate-otel](https://github.com/ChaminduAttanayaka/jaeger-ecs-fargate-otel) | Jaeger v2 on ECS Fargate with an OpenTelemetry Collector sidecar that names each WSO2 MI service from a header, with an end-to-end test |
 | [nexus-repository-mirror](https://github.com/ChaminduAttanayaka/nexus-repository-mirror) | Mirrors artifacts between Sonatype Nexus repositories with retries and failure tracking |
 
 ## Contact
