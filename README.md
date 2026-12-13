@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/portfolio.svg" width="100%" alt="Chamindu Attanayaka - DevOps Cloud Platform Engineering Portfolio" />
+<img src="./assets/portfolio.svg" width="100%" alt="Chamindu Attanayaka, DevOps and cloud platform engineering portfolio banner" />
 
 <br>
 
@@ -11,10 +11,40 @@
 <br>
 
 [Load Testing](https://github.com/ChaminduAttanayaka/jmeter-aws-load-testing-platform) ·
-[EKS Observability](https://github.com/ChaminduAttanayaka/Observability-on-AWS-EKS-Fargate) ·
+[EKS Observability](https://github.com/ChaminduAttanayaka/observability-eks-fargate) ·
 [HPA Automation](https://github.com/ChaminduAttanayaka/jenkins-kubernetes-hpa-manager) ·
 [Rollout Automation](https://github.com/ChaminduAttanayaka/jenkins-eks-rollout-restart) ·
 [PDB Automation](https://github.com/ChaminduAttanayaka/jenkins-eks-poddisruptionbudget-manager) ·
 [Container Build](https://github.com/ChaminduAttanayaka/jenkins-ecr-docker-image-builder)
 
 </div>
+
+## About me
+
+DevOps Engineer at **Millennium IT ESP** in Colombo, Sri Lanka. I build and run cloud platforms on **AWS** and **Azure** for enterprise clients in insurance, telecom and business services: Kubernetes on Amazon EKS (including Fargate), CI/CD with Jenkins, infrastructure as code with Terraform, and observability with Prometheus, Grafana and Jaeger.
+
+**Core stack:** AWS (EKS, ECS, EC2, VPC, IAM, S3, ECR, CloudWatch) · Azure (AKS) · Kubernetes · Helm · Docker · Terraform · Jenkins · GitHub Actions · Bash · Python · Prometheus · Grafana
+
+## Certifications
+
+- AWS Certified Solutions Architect, Professional (SAP-C02)
+- AWS Certified Solutions Architect, Associate (SAA-C03)
+- AWS Certified SysOps Administrator, Associate (SOA-C02)
+- Microsoft Certified: Azure Administrator Associate (AZ-104)
+- HashiCorp Certified: Terraform Associate (003)
+
+All verifiable on [Credly](https://www.credly.com/users/chamindu-attanayaka).
+
+## Featured projects
+
+| Project | What it does |
+| --- | --- |
+| [jmeter-aws-load-testing-platform](https://github.com/ChaminduAttanayaka/jmeter-aws-load-testing-platform) | API load testing on EC2 with JMeter, provisioned by Terraform and driven by Jenkins over SSM |
+| [observability-eks-fargate](https://github.com/ChaminduAttanayaka/observability-eks-fargate) | Prometheus and Grafana on EKS Fargate with EFS persistence and alert rules |
+| [grafana-backup-restore-toolkit](https://github.com/ChaminduAttanayaka/grafana-backup-restore-toolkit) | Backup and restore of Grafana dashboards, folders, datasources and alerting via the HTTP API |
+| [jenkins-kubernetes-hpa-manager](https://github.com/ChaminduAttanayaka/jenkins-kubernetes-hpa-manager) | Jenkins pipeline that discovers deployments and manages HPAs on EKS |
+| [nexus-repository-mirror](https://github.com/ChaminduAttanayaka/nexus-repository-mirror) | Mirrors artifacts between Sonatype Nexus repositories with retries and failure tracking |
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/chaminduattanayaka/) · [Portfolio](https://portfolio.chamindu-m-a.workers.dev/)
