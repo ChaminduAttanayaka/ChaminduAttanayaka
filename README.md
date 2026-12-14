@@ -1,51 +1,60 @@
 <div align="center">
 
-<img src="./assets/portfolio.svg" width="100%" alt="Chamindu Attanayaka, DevOps and cloud platform engineering portfolio banner" />
-
-<br>
+<img src="./assets/banner.svg" width="100%" alt="Chamindu Attanayaka, DevOps Engineer: AWS, Azure, Kubernetes, Terraform, CI/CD and observability" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chaminduattanayaka/)
-[![Credly](https://img.shields.io/badge/Credly-Credentials-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/chamindu-attanayaka)
-[![Projects](https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ChaminduAttanayaka?tab=repositories)
-
-<br>
-
-[Load Testing](https://github.com/ChaminduAttanayaka/jmeter-aws-load-testing-platform) ·
-[EKS Observability](https://github.com/ChaminduAttanayaka/observability-eks-fargate) ·
-[EKS Terraform Module](https://github.com/ChaminduAttanayaka/terraform-aws-eks-baseline) ·
-[EKS Ops Toolkit](https://github.com/ChaminduAttanayaka/jenkins-eks-ops-toolkit) ·
-[Jaeger Tracing](https://github.com/ChaminduAttanayaka/jaeger-ecs-fargate-otel)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.chamindu-m-a.workers.dev/)
+[![Credly](https://img.shields.io/badge/Credly-Certifications-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/chamindu-attanayaka)
 
 </div>
 
-## About me
+## 👋 About me
 
-DevOps Engineer at **Millennium IT ESP** in Colombo, Sri Lanka. I build and run cloud platforms on **AWS** and **Azure** for enterprise clients in insurance, telecom and business services: Kubernetes on Amazon EKS (including Fargate), CI/CD with Jenkins, infrastructure as code with Terraform, and observability with Prometheus, Grafana and Jaeger.
+I'm a **DevOps Engineer at Millennium IT ESP** in Colombo, Sri Lanka. I build and run cloud platforms on AWS and Azure for enterprise clients in insurance, telecom and business services.
 
-**Core stack:** AWS (EKS, ECS, EC2, VPC, IAM, S3, ECR, CloudWatch) · Azure (AKS) · Kubernetes · Helm · Docker · Terraform · Jenkins · GitHub Actions · Bash · Python · Prometheus · Grafana
+- 🚀 Running workloads on **Amazon EKS** (managed nodes and Fargate), with CI/CD in **Jenkins** and infrastructure as code in **Terraform**
+- 🔭 Running observability with **Prometheus**, **Grafana** and **Jaeger**, including OpenTelemetry tracing for WSO2 Micro Integrator
+- 📚 Currently studying for the **Certified Kubernetes Administrator (CKA)**
+- 💼 Open to remote **Senior DevOps / Platform Engineer** roles
 
-## Certifications
+## 🛠️ Tech stack
 
-- AWS Certified Solutions Architect, Professional (SAP-C02)
-- AWS Certified Solutions Architect, Associate (SAA-C03)
-- AWS Certified SysOps Administrator, Associate (SOA-C02)
-- Microsoft Certified: Azure Administrator Associate (AZ-104)
-- HashiCorp Certified: Terraform Associate (003)
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,azure,kubernetes,docker,terraform,jenkins,githubactions,prometheus,grafana,linux,nginx,bash,python&perline=13" alt="AWS, Azure, Kubernetes, Docker, Terraform, Jenkins, GitHub Actions, Prometheus, Grafana, Linux, NGINX, Bash, Python" />
+</p>
+
+| Area | Tools |
+| --- | --- |
+| Cloud | AWS (EKS, ECS, EC2, VPC, IAM, S3, ECR, EFS, CloudWatch), Azure (AKS) |
+| Containers | Kubernetes, Helm, Docker, Fargate |
+| IaC and CI/CD | Terraform, Jenkins, GitHub Actions |
+| Observability | Prometheus, Grafana, Jaeger, OpenTelemetry, Elastic Stack |
+| Scripting | Bash, Python |
+
+## 📌 Featured projects
+
+| Project | What it shows |
+| --- | --- |
+| [**terraform-aws-eks-baseline**](https://github.com/ChaminduAttanayaka/terraform-aws-eks-baseline) | Secure-by-default EKS module: multi-AZ VPC, KMS encryption, private endpoint, IRSA and add-ons. Tested with `terraform test`, scanned with Trivy. |
+| [**jaeger-ecs-fargate-otel**](https://github.com/ChaminduAttanayaka/jaeger-ecs-fargate-otel) | Jaeger v2 on ECS Fargate with an OpenTelemetry Collector sidecar that names each WSO2 MI service from a header, proven by an end-to-end test. |
+| [**jmeter-aws-load-testing-platform**](https://github.com/ChaminduAttanayaka/jmeter-aws-load-testing-platform) | API load testing on EC2 with JMeter, provisioned by Terraform, driven by Jenkins over SSM, image published to GHCR. |
+| [**jenkins-eks-ops-toolkit**](https://github.com/ChaminduAttanayaka/jenkins-eks-ops-toolkit) | Jenkins pipelines for EKS day-2 operations: HPA, PodDisruptionBudgets, safe rollout restarts and ECR builds. |
+| [**observability-eks-fargate**](https://github.com/ChaminduAttanayaka/observability-eks-fargate) | Prometheus and Grafana on EKS Fargate with EFS persistence. Also available [for Azure AKS](https://github.com/ChaminduAttanayaka/observability-azure-node). |
+| [**grafana-backup-restore-toolkit**](https://github.com/ChaminduAttanayaka/grafana-backup-restore-toolkit) | Backup and restore of Grafana dashboards, datasources and alerting through the HTTP API. |
+| [**nexus-repository-mirror**](https://github.com/ChaminduAttanayaka/nexus-repository-mirror) | Mirrors artifacts between Sonatype Nexus repositories with retries, failure tracking and tests. |
+
+## 🏅 Certifications
+
+| Certification | Issuer |
+| --- | --- |
+| Solutions Architect, Professional (SAP-C02) | AWS |
+| Solutions Architect, Associate (SAA-C03) | AWS |
+| SysOps Administrator, Associate (SOA-C02) | AWS |
+| Azure Administrator Associate (AZ-104) | Microsoft |
+| Terraform Associate (003) | HashiCorp |
 
 All verifiable on [Credly](https://www.credly.com/users/chamindu-attanayaka).
 
-## Featured projects
+## 📫 Contact
 
-| Project | What it does |
-| --- | --- |
-| [jmeter-aws-load-testing-platform](https://github.com/ChaminduAttanayaka/jmeter-aws-load-testing-platform) | API load testing on EC2 with JMeter, provisioned by Terraform and driven by Jenkins over SSM |
-| [observability-eks-fargate](https://github.com/ChaminduAttanayaka/observability-eks-fargate) | Prometheus and Grafana on EKS Fargate with EFS persistence and alert rules |
-| [grafana-backup-restore-toolkit](https://github.com/ChaminduAttanayaka/grafana-backup-restore-toolkit) | Backup and restore of Grafana dashboards, folders, datasources and alerting via the HTTP API |
-| [terraform-aws-eks-baseline](https://github.com/ChaminduAttanayaka/terraform-aws-eks-baseline) | Secure-by-default Terraform module for EKS: VPC, KMS encryption, private endpoint, IRSA, add-ons, tested with `terraform test` |
-| [jenkins-eks-ops-toolkit](https://github.com/ChaminduAttanayaka/jenkins-eks-ops-toolkit) | Jenkins pipelines for EKS day-2 operations: HPA, PDB, safe rollout restarts and ECR image builds |
-| [jaeger-ecs-fargate-otel](https://github.com/ChaminduAttanayaka/jaeger-ecs-fargate-otel) | Jaeger v2 on ECS Fargate with an OpenTelemetry Collector sidecar that names each WSO2 MI service from a header, with an end-to-end test |
-| [nexus-repository-mirror](https://github.com/ChaminduAttanayaka/nexus-repository-mirror) | Mirrors artifacts between Sonatype Nexus repositories with retries and failure tracking |
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/chaminduattanayaka/) · [Portfolio](https://portfolio.chamindu-m-a.workers.dev/)
+The best way to reach me is [LinkedIn](https://www.linkedin.com/in/chaminduattanayaka/).
